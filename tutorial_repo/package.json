@@ -1,0 +1,41 @@
+{
+  "name": "mini-hermes-course",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build an AI agent with a desktop GUI from scratch in 3 days, on Kimi K3.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "doctor": "node tools/doctor.mjs",
+    "mock": "node tools/mock-llm.mjs",
+    "step": "node tools/run.mjs step",
+    "my": "node tools/run.mjs my",
+    "catchup": "node tools/catchup.mjs",
+    "exercise": "node tools/exercise.mjs",
+    "docs": "node tools/sync-docs.mjs && node tools/build-slides.mjs",
+    "check": "node tools/check.mjs",
+    "postinstall": "node tools/get-electron.mjs",
+    "format": "prettier --write steps exercises solutions tools",
+    "package": "node tools/package.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "^44.9.1",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^5.0.0",
+    "marked": "^16.4.0",
+    "prettier": "^3.10.3",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6"
+  }
+}

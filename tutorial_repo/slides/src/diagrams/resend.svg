@@ -1,0 +1,29 @@
+<svg class="diagram" viewBox="0 0 1400 290" role="img" aria-label="{{Every request contains the whole conversation again|요청마다 대화 전체를 다시 보냅니다}}">
+  <text class="t s" x="0" y="53">{{Request 1|요청 1}}</text>
+  <rect class="box" x="220" y="10" width="130" height="66" rx="14"/>
+  <text class="t  s" x="285" y="52" text-anchor="middle">system</text>
+  <rect class="box acc" x="364" y="10" width="130" height="66" rx="14"/>
+  <text class="t acc s" x="429" y="52" text-anchor="middle">user</text>
+  <text class="t s" x="0" y="148">{{Request 2|요청 2}}</text>
+  <rect class="box" x="220" y="105" width="130" height="66" rx="14"/>
+  <text class="t  s" x="285" y="147" text-anchor="middle">system</text>
+  <rect class="box acc" x="364" y="105" width="130" height="66" rx="14"/>
+  <text class="t acc s" x="429" y="147" text-anchor="middle">user</text>
+  <rect class="box good" x="508" y="105" width="170" height="66" rx="14"/>
+  <text class="t good s" x="593" y="147" text-anchor="middle">assistant</text>
+  <rect class="box acc" x="692" y="105" width="130" height="66" rx="14"/>
+  <text class="t acc s" x="757" y="147" text-anchor="middle">user</text>
+  <text class="t s" x="0" y="243">{{Request 3|요청 3}}</text>
+  <rect class="box" x="220" y="200" width="130" height="66" rx="14"/>
+  <text class="t  s" x="285" y="242" text-anchor="middle">system</text>
+  <rect class="box acc" x="364" y="200" width="130" height="66" rx="14"/>
+  <text class="t acc s" x="429" y="242" text-anchor="middle">user</text>
+  <rect class="box good" x="508" y="200" width="170" height="66" rx="14"/>
+  <text class="t good s" x="593" y="242" text-anchor="middle">assistant</text>
+  <rect class="box acc" x="692" y="200" width="130" height="66" rx="14"/>
+  <text class="t acc s" x="757" y="242" text-anchor="middle">user</text>
+  <rect class="box good" x="836" y="200" width="170" height="66" rx="14"/>
+  <text class="t good s" x="921" y="242" text-anchor="middle">assistant</text>
+  <rect class="box acc" x="1020" y="200" width="130" height="66" rx="14"/>
+  <text class="t acc s" x="1085" y="242" text-anchor="middle">user</text>
+</svg>

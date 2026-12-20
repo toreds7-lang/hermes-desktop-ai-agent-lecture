@@ -1,0 +1,26 @@
+<svg class="diagram" viewBox="0 0 1400 260" role="img" aria-label="{{Cutting is allowed before a user or assistant message, not before a tool result|user나 assistant 메시지 앞에서는 자를 수 있지만 도구 결과 앞에서는 안 됩니다}}">
+  <rect class="box" x="0" y="60" width="120" height="70" rx="14"/><text class="t s" x="60" y="104" text-anchor="middle">user</text>
+  <rect class="box" x="136" y="60" width="160" height="70" rx="14"/>
+  <text class="t s" x="216" y="104" text-anchor="middle">assistant</text>
+  <text class="t good" x="128" y="175" text-anchor="middle">✓</text>
+  <rect class="box" x="312" y="60" width="120" height="70" rx="14"/>
+  <text class="t s" x="372" y="104" text-anchor="middle">user</text>
+  <text class="t good" x="304" y="175" text-anchor="middle">✓</text>
+  <rect class="box acc" x="448" y="60" width="260" height="70" rx="14"/>
+  <text class="t s acc" x="578" y="104" text-anchor="middle">assistant → a, b</text>
+  <text class="t good" x="440" y="175" text-anchor="middle">✓</text>
+  <rect class="box warn" x="724" y="60" width="140" height="70" rx="14"/>
+  <text class="t s warn" x="794" y="104" text-anchor="middle">tool a</text>
+  <text class="t warn" x="716" y="175" text-anchor="middle">✗</text>
+  <rect class="box warn" x="880" y="60" width="140" height="70" rx="14"/>
+  <text class="t s warn" x="950" y="104" text-anchor="middle">tool b</text>
+  <text class="t warn" x="872" y="175" text-anchor="middle">✗</text>
+  <rect class="box" x="1036" y="60" width="160" height="70" rx="14"/>
+  <text class="t s" x="1116" y="104" text-anchor="middle">assistant</text>
+  <text class="t good" x="1028" y="175" text-anchor="middle">✓</text>
+  <rect class="box" x="1212" y="60" width="120" height="70" rx="14"/>
+  <text class="t s" x="1272" y="104" text-anchor="middle">user</text>
+  <text class="t good" x="1204" y="175" text-anchor="middle">✓</text>
+  <path class="ln acc" d="M460,45 V25 H1010 V45"/>
+  <text class="t s" x="735" y="235" text-anchor="middle">{{a call and its results must stay together|호출과 결과는 떨어지면 안 됩니다}}</text>
+</svg>

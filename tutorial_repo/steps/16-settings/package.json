@@ -1,0 +1,10 @@
+{
+  "name": "mini-hermes",
+  "productName": "Mini Hermes",
+  "version": "1.0.0",
+  "description": "My own AI agent with a desktop window",
+  "author": "Your Name",
+  "private": true,
+  "type": "module",
+  "main": "out/main/index.js"
+}

@@ -1,0 +1,18 @@
+<svg class="diagram" viewBox="0 0 1400 400" role="img" aria-label="{{Your program sends messages to Kimi and gets a message back|내 프로그램이 Kimi에게 메시지를 보내고 답을 받습니다}}">
+  <defs>
+    <marker id="http-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="http-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="http-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box acc" x="0" y="30" width="360" height="340" rx="14"/>
+  <text class="t acc" x="30" y="85">{{Your program|내 프로그램}}</text>
+  <text class="t s" x="30" y="128">Node.js fetch()</text>
+  <rect class="box" x="1040" y="30" width="360" height="340" rx="14"/>
+  <text class="t" x="1070" y="85">Kimi K3</text>
+  <text class="t s" x="1070" y="128">{{a web service|웹 서비스}}</text>
+  <path class="ln acc" d="M360,150 H1034" marker-end="url(#http-acc)"/>
+  <text class="t mono" x="400" y="130">POST /v1/chat/completions</text>
+  <text class="t mono" x="400" y="190">{ model, messages: [ ... ] }</text>
+  <path class="ln good" d="M1040,290 H366" marker-end="url(#http-good)"/>
+  <text class="t mono" x="400" y="270">{ choices: [ { message } ], usage }</text>
+</svg>

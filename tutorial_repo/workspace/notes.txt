@@ -1,0 +1,6 @@
+Team meeting, Monday
+
+- Mina will finish the login page by Wednesday.
+- Jun found a bug: the total in report.js is wrong when a price is missing.
+- Next meeting: Thursday 10:00, room 3.
+- Open question: do we support Korean file names?

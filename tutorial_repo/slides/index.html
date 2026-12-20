@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your own AI agent</title>
+<style>
+:root {
+  --bg: #f6f7f9; --surface: #fff; --ink: #141820; --muted: #586174; --line: #d6dae2;
+  --accent: #2443d0; --accent-soft: #e6ebff; --on-accent: #fff; color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f131a; --surface: #171c25; --ink: #e9ecf1; --muted: #9ba5b5; --line: #2b3240;
+    --accent: #8ea6ff; --accent-soft: #1d2747; --on-accent: #0f131a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 "Segoe UI", "Malgun Gothic", system-ui, sans-serif; }
+main { max-width: 1080px; margin: 0 auto; padding: 56px 16px 64px; }
+h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.02em; }
+.lead { font-size: 19px; color: var(--muted); max-width: 720px; margin: 0 0 36px; }
+:lang(ko) { word-break: keep-all; }
+.days { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+.card span { font-weight: 700; color: var(--accent); }
+.card h2 { font-size: 22px; margin: 4px 0 6px; }
+.card p { margin: 0 0 16px; color: var(--muted); }
+a { text-decoration: none; font-weight: 600; font-size: 15px; padding: 7px 14px; border-radius: 8px; margin-right: 6px; background: var(--accent); color: var(--on-accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.help { margin-top: 16px; color: var(--muted); }
+kbd { font: 600 13px "Segoe UI", system-ui, sans-serif; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0 6px; color: var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Build your own AI agent</h1>
+  <p class="lead">Three days, from one HTTP request to a desktop app. <span lang="ko">HTTP 요청 하나에서 데스크톱 앱까지, 3일.</span></p>
+  <div class="days">
+    <div class="card">
+      <span>Day 1 · 1일차</span>
+      <h2>The agent</h2>
+      <p lang="ko">에이전트</p>
+      <a href="en/day1.html">English</a><a href="ko/day1.html" lang="ko">한국어</a>
+    </div>
+    <div class="card">
+      <span>Day 2 · 2일차</span>
+      <h2>Memory, skills and a window</h2>
+      <p lang="ko">기억, 스킬, 그리고 창</p>
+      <a href="en/day2.html">English</a><a href="ko/day2.html" lang="ko">한국어</a>
+    </div>
+    <div class="card">
+      <span>Day 3 · 3일차</span>
+      <h2>From prototype to product</h2>
+      <p lang="ko">시제품에서 제품으로</p>
+      <a href="en/day3.html">English</a><a href="ko/day3.html" lang="ko">한국어</a>
+    </div>
+  </div>
+  <div class="card help">
+    <kbd>&#8594;</kbd> <kbd>&#8592;</kbd> move &nbsp; <kbd>S</kbd> speaker notes with a timer &nbsp; <kbd>O</kbd> overview &nbsp;
+    <kbd>F</kbd> full screen &nbsp; <kbd>T</kbd> light or dark &nbsp; <kbd>Ctrl</kbd>+<kbd>P</kbd> save as PDF
+  </div>
+</main>
+</body>
+</html>

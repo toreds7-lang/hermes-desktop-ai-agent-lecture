@@ -1,0 +1,15 @@
+<svg class="diagram" viewBox="0 0 1400 470" role="img" aria-label="{{Ask the model; if it wants tools, run them and ask again; otherwise show the answer|모델에게 묻고, 도구를 원하면 실행하고 다시 묻고, 아니면 답을 보여 줍니다}}">
+  <defs>
+    <marker id="loop-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="loop-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="loop-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box acc" x="60" y="170" width="330" height="120" rx="14"/><text class="t acc" x="225" y="240" text-anchor="middle">{{Ask the model|모델에게 묻기}}</text>
+  <path class="box" d="M700,130 L900,230 L700,330 L500,230 Z"/><text class="t" x="700" y="239" text-anchor="middle">{{Tool calls?|도구 호출?}}</text>
+  <rect class="box warn" x="1010" y="170" width="330" height="120" rx="14"/><text class="t warn" x="1175" y="225" text-anchor="middle">{{Run the tools|도구 실행}}</text><text class="t s" x="1175" y="260" text-anchor="middle">{{add the results|결과 추가}}</text>
+  <path class="ln acc" d="M390,230 H494" marker-end="url(#loop-acc)"/>
+  <path class="ln warn" d="M900,230 H1004" marker-end="url(#loop-warn)"/><text class="t warn" x="952" y="212" text-anchor="middle">{{yes|예}}</text>
+  <path class="ln warn" d="M1175,170 V50 H225 V164" marker-end="url(#loop-warn)"/><text class="t s" x="700" y="36" text-anchor="middle">{{again, with everything that happened so far|지금까지의 모든 일을 가지고 다시}}</text>
+  <path class="ln good" d="M700,330 V384" marker-end="url(#loop-good)"/><text class="t good" x="720" y="366">{{no|아니요}}</text>
+  <rect class="box good" x="530" y="390" width="340" height="70" rx="14"/><text class="t good" x="700" y="434" text-anchor="middle">{{Final answer|최종 답}}</text>
+</svg>

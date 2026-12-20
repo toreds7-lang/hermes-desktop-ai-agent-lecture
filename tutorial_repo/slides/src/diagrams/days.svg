@@ -1,0 +1,15 @@
+<svg class="diagram" viewBox="0 0 1400 470" role="img" aria-label="{{Three days: agent, window, product|3일: 에이전트, 창, 제품}}">
+  <rect class="box @1" x="0" y="290" width="440" height="160" rx="14"/>
+  <text class="t @1" x="28" y="345">{{Day 1 · Agent|1일차 · 에이전트}}</text>
+  <text class="t s" x="28" y="388">{{Terminal. Reads, writes, runs.|터미널. 읽고, 쓰고, 실행합니다.}}</text>
+  <text class="t s" x="28" y="420">{{Asks before it changes anything.|바꾸기 전에 물어봅니다.}}</text>
+  <rect class="box @2" x="480" y="155" width="440" height="295" rx="14"/>
+  <text class="t @2" x="508" y="210">{{Day 2 · Memory and window|2일차 · 기억과 창}}</text>
+  <text class="t s" x="508" y="253">{{Knows you, learns skills.|나를 알고, 스킬을 배웁니다.}}</text>
+  <text class="t s" x="508" y="285">{{Moves into a desktop app.|데스크톱 앱으로 이사합니다.}}</text>
+  <rect class="box @3" x="960" y="20" width="440" height="430" rx="14"/>
+  <text class="t @3" x="988" y="75">{{Day 3 · Product|3일차 · 제품}}</text>
+  <text class="t s" x="988" y="118">{{Approvals by click, settings,|클릭으로 승인, 설정,}}</text>
+  <text class="t s" x="988" y="150">{{helpers, web search, a browser,|도우미, 웹 검색, 브라우저,}}</text>
+  <text class="t s" x="988" y="182">{{and an installer.|그리고 설치 파일.}}</text>
+</svg>

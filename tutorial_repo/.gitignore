@@ -1,0 +1,8 @@
+node_modules/
+out/
+dist/
+
+# Secrets and things your agent writes while it runs
+.env
+agent-home/
+my-agent-backup-*/

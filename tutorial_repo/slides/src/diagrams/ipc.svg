@@ -1,0 +1,17 @@
+<svg class="diagram" viewBox="0 0 1400 430" role="img" aria-label="{{The page calls send once and receives many events|페이지는 send를 한 번 부르고 이벤트를 여러 번 받습니다}}">
+  <defs>
+    <marker id="ipc-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="ipc-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="ipc-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box" x="0" y="10" width="320" height="66" rx="14"/><text class="t" x="160" y="52" text-anchor="middle">{{Page|페이지}}</text>
+  <rect class="box good" x="540" y="10" width="320" height="66" rx="14"/><text class="t good" x="700" y="52" text-anchor="middle">preload</text>
+  <rect class="box acc" x="1080" y="10" width="320" height="66" rx="14"/><text class="t acc" x="1240" y="52" text-anchor="middle">main</text>
+  <path class="ln dash" d="M160,76 V420"/><path class="ln dash" d="M700,76 V420"/><path class="ln dash" d="M1240,76 V420"/>
+  <path class="ln acc" d="M160,140 H694" marker-end="url(#ipc-acc)"/><text class="t mono" x="430" y="124" text-anchor="middle">agent.send("Hi")</text>
+  <path class="ln acc" d="M700,140 H1234" marker-end="url(#ipc-acc)"/><text class="t mono" x="970" y="124" text-anchor="middle">invoke("chat:send")</text>
+  <path class="ln good" d="M1240,220 H166" marker-end="url(#ipc-good)"/><text class="t mono good" x="970" y="206" text-anchor="middle">agent:event · thinking "The user ..."</text>
+  <path class="ln good" d="M1240,280 H166" marker-end="url(#ipc-good)"/><text class="t mono good" x="970" y="266" text-anchor="middle">agent:event · text "Hel"</text>
+  <path class="ln good" d="M1240,340 H166" marker-end="url(#ipc-good)"/><text class="t mono good" x="970" y="326" text-anchor="middle">agent:event · text "lo"</text>
+  <path class="ln acc" d="M1240,405 H166" marker-end="url(#ipc-acc)"/><text class="t s" x="970" y="391" text-anchor="middle">{{send() is done|send() 끝}}</text>
+</svg>

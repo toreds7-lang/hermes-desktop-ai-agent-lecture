@@ -1,0 +1,14 @@
+<svg class="diagram" viewBox="0 0 1400 330" role="img" aria-label="{{Live events and saved messages go through the same function|실시간 이벤트와 저장된 메시지가 같은 함수를 지납니다}}">
+  <defs>
+    <marker id="replay-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="replay-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="replay-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box" x="0" y="20" width="400" height="100" rx="14"/><text class="t s" x="200" y="80" text-anchor="middle">{{Live: events from the agent|실시간: 에이전트의 이벤트}}</text>
+  <rect class="box" x="0" y="200" width="400" height="100" rx="14"/><text class="t s" x="200" y="248" text-anchor="middle">{{Saved: messages from a file|저장됨: 파일의 메시지}}</text><text class="t mono" x="200" y="280" text-anchor="middle">itemsFromMessages()</text>
+  <path class="ln acc" d="M400,70 H560 V140 H634" marker-end="url(#replay-acc)"/>
+  <path class="ln acc" d="M400,250 H560 V180 H634" marker-end="url(#replay-acc)"/>
+  <rect class="box acc" x="640" y="100" width="300" height="120" rx="14"/><text class="t acc" x="790" y="170" text-anchor="middle">addEvent()</text>
+  <path class="ln good" d="M940,160 H1074" marker-end="url(#replay-good)"/>
+  <rect class="box good" x="1080" y="100" width="320" height="120" rx="14"/><text class="t good" x="1240" y="170" text-anchor="middle">{{Items on the screen|화면의 항목}}</text>
+</svg>

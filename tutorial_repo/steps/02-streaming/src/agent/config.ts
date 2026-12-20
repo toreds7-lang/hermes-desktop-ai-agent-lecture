@@ -1,0 +1,28 @@
+// config.ts: where the model lives. The values come from the .env file.
+
+export interface Config {
+  baseUrl: string;
+  apiKey: string;
+  model: string;
+  reasoningEffort?: string; // "low", "high" or "max"; the server decides if empty
+}
+
+function need(name: string): string {
+  const value = process.env[name];
+  if (!value) throw new Error(`${name} is missing. Add it to .env`);
+  return value;
+}
+
+export function loadConfig(): Config {
+  try {
+    process.loadEnvFile();
+  } catch {
+    // No .env file. That is fine if the variables are set some other way.
+  }
+  return {
+    baseUrl: need("KIMI_BASE_URL").replace(/\/+$/, ""),
+    apiKey: need("KIMI_API_KEY"),
+    model: need("KIMI_MODEL"),
+    reasoningEffort: process.env.KIMI_REASONING_EFFORT,
+  };
+}

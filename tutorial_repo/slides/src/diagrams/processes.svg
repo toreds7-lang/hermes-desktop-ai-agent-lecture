@@ -1,0 +1,15 @@
+<svg class="diagram" viewBox="0 0 1400 420" role="img" aria-label="{{The main process has Node.js and the key; the page has neither|main 프로세스에는 Node.js와 키가 있고 페이지에는 둘 다 없습니다}}">
+  <rect class="box acc" x="0" y="10" width="560" height="390" rx="14"/><text class="t acc" x="30" y="62">{{Main process|main 프로세스}}</text>
+  <text class="t" x="30" y="115">Node.js</text>
+  <text class="t s" x="30" y="165">{{✓ files, commands, network|✓ 파일, 명령, 네트워크}}</text>
+  <text class="t s" x="30" y="205">{{✓ the API key|✓ API 키}}</text>
+  <text class="t s" x="30" y="245">{{✓ the agent|✓ 에이전트}}</text>
+  <rect class="box" x="840" y="10" width="560" height="390" rx="14"/><text class="t" x="870" y="62">{{Renderer process|renderer 프로세스}}</text>
+  <text class="t" x="870" y="115">{{A web page, like in Chrome|웹 페이지, Chrome처럼}}</text>
+  <text class="t s" x="870" y="165">{{✓ draws the window (React)|✓ 창을 그립니다 (React)}}</text>
+  <text class="t s warn" x="870" y="205">{{✗ no files, no commands|✗ 파일도 명령도 쓸 수 없음}}</text>
+  <text class="t s warn" x="870" y="245">{{✗ no API key|✗ API 키 없음}}</text>
+  <rect class="box good" x="620" y="120" width="160" height="160" rx="14"/><text class="t good" x="700" y="190" text-anchor="middle">preload</text><text class="t s" x="700" y="226" text-anchor="middle">{{the door|문}}</text>
+  <path class="ln acc" d="M560,200 H620 M780,200 H840"/>
+  <text class="t" x="700" y="330" text-anchor="middle">IPC</text>
+</svg>

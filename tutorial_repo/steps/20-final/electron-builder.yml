@@ -1,0 +1,21 @@
+# electron-builder.yml: how to turn the built app into an installer.
+appId: com.example.mini-hermes # choose your own; it identifies the app forever
+productName: Mini Hermes
+directories:
+  output: dist
+  buildResources: build # contains icon.png
+files: # only these go into the installer: no source code, no .env
+  - out/**/*
+  - package.json
+npmRebuild: false
+win:
+  target: nsis
+nsis:
+  artifactName: mini-hermes-${version}-setup.${ext}
+  oneClick: true # installs for the current user, no administrator needed
+mac:
+  target: dmg
+  identity: null # not signed; macOS will warn
+linux:
+  target: AppImage
+  category: Utility

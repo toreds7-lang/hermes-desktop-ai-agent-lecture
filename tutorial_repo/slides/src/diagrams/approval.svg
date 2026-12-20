@@ -1,0 +1,18 @@
+<svg class="diagram" viewBox="0 0 1400 430" role="img" aria-label="{{The agent waits for a promise that your click completes|에이전트는 내 클릭이 완성하는 Promise를 기다립니다}}">
+  <defs>
+    <marker id="approval-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="approval-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="approval-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box acc" x="0" y="10" width="320" height="66" rx="14"/><text class="t acc" x="160" y="52" text-anchor="middle">{{Agent|에이전트}}</text>
+  <rect class="box" x="540" y="10" width="320" height="66" rx="14"/><text class="t mono" x="700" y="52" text-anchor="middle">main/chat.ts</text>
+  <rect class="box good" x="1080" y="10" width="320" height="66" rx="14"/><text class="t good" x="1240" y="52" text-anchor="middle">{{You|나}}</text>
+  <path class="ln dash" d="M160,76 V420"/><path class="ln dash" d="M700,76 V420"/><path class="ln dash" d="M1240,76 V420"/>
+  <path class="ln acc" d="M160,140 H694" marker-end="url(#approval-acc)"/><text class="t mono" x="430" y="124" text-anchor="middle">await approve(...)</text>
+  <path class="ln acc" d="M700,185 H1234" marker-end="url(#approval-acc)"/><text class="t s" x="970" y="169" text-anchor="middle">{{"Allow write_file?"|"write_file을 허용할까요?"}}</text>
+  <rect class="box warn" x="60" y="180" width="200" height="170" rx="14"/><text class="t warn" x="160" y="273" text-anchor="middle">{{waits|기다림}}</text>
+  <text class="t mono" x="720" y="250">waiting.set(id, resolve)</text>
+  <path class="ln good" d="M1240,320 H706" marker-end="url(#approval-good)"/><text class="t good" x="970" y="304" text-anchor="middle">{{click|클릭}}</text>
+  <text class="t mono" x="720" y="360">waiting.get(id)(true)</text>
+  <path class="ln good" d="M700,395 H166" marker-end="url(#approval-good)"/><text class="t s good" x="430" y="381" text-anchor="middle">{{continues right here|바로 여기서 계속}}</text>
+</svg>

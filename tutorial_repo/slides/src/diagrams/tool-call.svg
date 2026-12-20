@@ -1,0 +1,19 @@
+<svg class="diagram" viewBox="0 0 1400 470" role="img" aria-label="{{The model asks for a tool, your program runs it|모델은 도구를 부탁하고 프로그램이 실행합니다}}">
+  <defs>
+    <marker id="tool-call-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="tool-call-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="tool-call-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box acc" x="0" y="10" width="300" height="70" rx="14"/><text class="t acc" x="150" y="54" text-anchor="middle">{{Your program|내 프로그램}}</text>
+  <rect class="box" x="1100" y="10" width="300" height="70" rx="14"/><text class="t" x="1250" y="54" text-anchor="middle">Kimi K3</text>
+  <path class="ln dash" d="M150,80 V460"/><path class="ln dash" d="M1250,80 V460"/>
+  <path class="ln acc" d="M150,140 H1244" marker-end="url(#tool-call-acc)"/>
+  <text class="t" x="700" y="125" text-anchor="middle">{{messages + list of tools|메시지 + 도구 목록}}</text>
+  <path class="ln good" d="M1250,220 H156" marker-end="url(#tool-call-good)"/>
+  <text class="t mono good" x="700" y="205" text-anchor="middle">tool_calls: read_file {"path":"notes.txt"}</text>
+  <rect class="box warn" x="40" y="250" width="560" height="70" rx="14"/><text class="t warn" x="66" y="294">{{your code reads the file|내 코드가 파일을 읽습니다}}</text>
+  <path class="ln acc" d="M150,375 H1244" marker-end="url(#tool-call-acc)"/>
+  <text class="t" x="700" y="360" text-anchor="middle">{{the file's text, as a "tool" message|파일 내용을 "tool" 메시지로}}</text>
+  <path class="ln good" d="M1250,445 H156" marker-end="url(#tool-call-good)"/>
+  <text class="t" x="700" y="430" text-anchor="middle">{{"The meeting is on Thursday."|"회의는 목요일입니다."}}</text>
+</svg>

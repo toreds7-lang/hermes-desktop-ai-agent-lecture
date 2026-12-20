@@ -1,0 +1,15 @@
+<svg class="diagram" viewBox="0 0 1400 400" role="img" aria-label="{{Look, act, look again: the agent sends commands and gets the page back as text|보고, 행동하고, 다시 봅니다: 에이전트는 명령을 보내고 페이지를 글로 돌려받습니다}}">
+  <defs>
+    <marker id="cdp-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="cdp-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="cdp-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box acc" x="0" y="80" width="300" height="240" rx="14"/><text class="t acc" x="150" y="190" text-anchor="middle">{{Agent|에이전트}}</text><text class="t s" x="150" y="234" text-anchor="middle">browser-tools.ts</text>
+  <rect class="box" x="550" y="80" width="300" height="240" rx="14"/><text class="t" x="700" y="190" text-anchor="middle">{{Our code|우리 코드}}</text><text class="t s" x="700" y="234" text-anchor="middle">browser.ts, cdp.ts</text>
+  <rect class="box good" x="1100" y="80" width="300" height="240" rx="14"/><text class="t good" x="1250" y="190" text-anchor="middle">Chrome / Edge</text><text class="t s" x="1250" y="234" text-anchor="middle">{{its own, empty profile|비어 있는 별도 프로필}}</text>
+  <path class="ln acc" d="M300,140 H544" marker-end="url(#cdp-acc)"/><text class="t s" x="422" y="122" text-anchor="middle">{{click number 11|11번 클릭}}</text>
+  <path class="ln acc" d="M850,140 H1094" marker-end="url(#cdp-acc)"/><text class="t mono" x="972" y="122" text-anchor="middle">{ "id": 7, … }</text>
+  <path class="ln good" d="M1100,262 H856" marker-end="url(#cdp-good)"/><text class="t s good" x="978" y="300" text-anchor="middle">{{roles and names|역할과 이름}}</text>
+  <path class="ln good" d="M550,262 H306" marker-end="url(#cdp-good)"/><text class="t s good" x="428" y="300" text-anchor="middle">{{the new page|새 페이지}}</text>
+  <text class="t s" x="422" y="372" text-anchor="middle">{{text with numbers|번호가 붙은 글}}</text><text class="t s" x="972" y="372" text-anchor="middle">WebSocket, JSON</text>
+</svg>

@@ -1,0 +1,79 @@
+// loop.ts: the agent. Ask the model, run the tools it asks for, repeat.
+import type { Config } from "./config";
+import { streamChat, type Message, type ToolCall } from "./llm";
+import { runTool, toToolSpecs, type Tool, type ToolArgs } from "./tools";
+
+/** Everything that happens during a run. The terminal and the window both show these. */
+export type AgentEvent =
+  | { type: "thinking"; text: string }
+  | { type: "text"; text: string }
+  | { type: "tool_start"; id: string; name: string; args: ToolArgs }
+  | { type: "tool_end"; id: string; result: string }
+  | { type: "notice"; text: string };
+
+/** A question for the user: may this tool run? */
+export interface ApprovalRequest {
+  id: string;
+  name: string;
+  args: ToolArgs;
+}
+
+export interface RunOptions {
+  config: Config;
+  system: string;
+  history: Message[]; // new messages are added to this array
+  tools: Tool[];
+  emit: (event: AgentEvent) => void;
+  approve: (request: ApprovalRequest) => Promise<boolean>;
+  maxSteps?: number;
+}
+
+export async function runAgent(options: RunOptions): Promise<void> {
+  const { config, system, history, tools, emit, maxSteps = 25 } = options;
+
+  for (let step = 0; step < maxSteps; step++) {
+    const reply = await streamChat(
+      config,
+      [{ role: "system", content: system }, ...history],
+      toToolSpecs(tools),
+      {
+        onThinking: (text) => emit({ type: "thinking", text }),
+        onText: (text) => emit({ type: "text", text }),
+      },
+    );
+    history.push(reply);
+    if (!reply.tool_calls) return; // a reply without tool calls is the final answer
+
+    for (const call of reply.tool_calls) {
+      const result = await runCall(call, options);
+      history.push({ role: "tool", tool_call_id: call.id, content: result });
+    }
+  }
+  emit({ type: "notice", text: `Stopped after ${maxSteps} steps.` });
+}
+
+async function runCall(call: ToolCall, options: RunOptions): Promise<string> {
+  const { config, tools, emit, approve } = options;
+  const { name, arguments: json } = call.function;
+
+  let args: ToolArgs = {};
+  let badJson = false;
+  try {
+    args = JSON.parse(json || "{}");
+  } catch {
+    badJson = true;
+  }
+
+  emit({ type: "tool_start", id: call.id, name, args });
+  const needsApproval = tools.find((t) => t.name === name)?.needsApproval;
+  let result: string;
+  if (badJson) {
+    result = "Error: the arguments were not valid JSON. Try again.";
+  } else if (needsApproval && !(await approve({ id: call.id, name, args }))) {
+    result = "The user denied this action. Do not repeat it. Ask what to do.";
+  } else {
+    result = await runTool(tools, name, args, config);
+  }
+  emit({ type: "tool_end", id: call.id, result });
+  return result;
+}

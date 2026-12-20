@@ -1,0 +1,19 @@
+<svg class="diagram" viewBox="0 0 1400 440" role="img" aria-label="{{The helper reads many files in its own conversation; only the answer comes back|도우미는 자기 대화에서 많은 파일을 읽고 답만 돌아옵니다}}">
+  <defs>
+    <marker id="helper-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="helper-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="helper-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box acc" x="0" y="10" width="560" height="420" rx="14"/><text class="t acc" x="28" y="60">{{Your conversation|내 대화}}</text>
+  <rect class="box" x="28" y="85" width="504" height="64" rx="14"/><text class="t s" x="52" y="125">{{user: compare all files|user: 모든 파일을 비교해 줘}}</text>
+  <rect class="box warn" x="28" y="163" width="504" height="64" rx="14"/><text class="t mono warn" x="52" y="203">delegate({ task: "..." })</text>
+  <rect class="box good" x="28" y="241" width="504" height="64" rx="14"/><text class="t s good" x="52" y="281">{{tool: one short answer|tool: 짧은 답 하나}}</text>
+  <rect class="box" x="28" y="319" width="504" height="64" rx="14"/><text class="t s" x="52" y="359">{{assistant: here is the table|assistant: 표로 정리했습니다}}</text>
+  <rect class="box" x="840" y="10" width="560" height="420" rx="14"/><text class="t" x="868" y="60">{{Helper: new, empty conversation|도우미: 비어 있는 새 대화}}</text>
+  <rect class="box" x="868" y="85" width="504" height="64" rx="14"/><text class="t mono" x="892" y="125">read_file · read_file · read_file</text>
+  <rect class="box" x="868" y="163" width="504" height="142" rx="14"/><text class="t s" x="892" y="240">{{thirty files of text ...|파일 서른 개의 내용 ...}}</text>
+  <rect class="box good" x="868" y="319" width="504" height="64" rx="14"/><text class="t s good" x="892" y="359">{{final answer|최종 답}}</text>
+  <path class="ln warn" d="M532,195 H862" marker-end="url(#helper-warn)"/>
+  <path class="ln good" d="M868,351 H700 V273 H538" marker-end="url(#helper-good)"/>
+  <text class="t s" x="868" y="412">{{thrown away at the end|끝나면 버립니다}}</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg class="diagram" viewBox="0 0 1400 360" role="img" aria-label="{{The terminal and the window use the same Agent class|터미널과 창이 같은 Agent 클래스를 씁니다}}">
+  <defs>
+    <marker id="agent-class-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="agent-class-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="agent-class-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <rect class="box" x="0" y="20" width="360" height="120" rx="14"/><text class="t mono" x="180" y="72" text-anchor="middle">cli.ts</text><text class="t s" x="180" y="110" text-anchor="middle">{{terminal · this morning|터미널 · 오늘 오전}}</text>
+  <rect class="box" x="0" y="210" width="360" height="120" rx="14"/><text class="t mono" x="180" y="262" text-anchor="middle">main/chat.ts</text><text class="t s" x="180" y="300" text-anchor="middle">{{window · this afternoon|창 · 오늘 오후}}</text>
+  <path class="ln acc" d="M360,80 H520 V150 H594" marker-end="url(#agent-class-acc)"/>
+  <path class="ln acc" d="M360,270 H520 V200 H594" marker-end="url(#agent-class-acc)"/>
+  <rect class="box acc" x="600" y="60" width="800" height="230" rx="14"/><text class="t acc" x="630" y="112">class Agent</text>
+  <text class="t mono" x="630" y="160">send(text)   openSession(id)   newSession()</text>
+  <text class="t s" x="630" y="205">{{history · sessions · memory · skills · tools|기록 · 세션 · 기억 · 스킬 · 도구}}</text>
+  <text class="t s" x="630" y="245">{{runAgent() from lesson 05 does the work|일은 레슨 05의 runAgent()가 합니다}}</text>
+</svg>

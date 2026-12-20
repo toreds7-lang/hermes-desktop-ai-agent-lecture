@@ -1,0 +1,18 @@
+<svg class="diagram" viewBox="0 0 1400 300" role="img" aria-label="{{The network cuts the text anywhere; the buffer keeps the unfinished line|네트워크는 글을 아무 데서나 자르고, 버퍼는 끝나지 않은 줄을 보관합니다}}">
+  <defs>
+    <marker id="chunks-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head acc"/></marker>
+    <marker id="chunks-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head good"/></marker>
+    <marker id="chunks-warn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="head warn"/></marker>
+  </defs>
+  <text class="t s" x="0" y="30">{{piece 1|조각 1}}</text>
+  <rect class="box" x="0" y="45" width="640" height="80" rx="14"/>
+  <text class="t mono" x="24" y="93">data: {"content":"Hel"}⏎ data: {"con</text>
+  <text class="t s" x="700" y="30">{{piece 2|조각 2}}</text>
+  <rect class="box" x="700" y="45" width="640" height="80" rx="14"/>
+  <text class="t mono" x="724" y="93">tent":"lo"}⏎</text>
+  <path class="ln warn" d="M540,130 V205" marker-end="url(#chunks-warn)"/>
+  <rect class="box warn" x="380" y="210" width="320" height="70" rx="14"/>
+  <text class="t mono" x="404" y="253">buffer = 'data: {"con'</text>
+  <path class="ln good" d="M700,245 H860 V132" marker-end="url(#chunks-good)"/>
+  <text class="t s good" x="890" y="235">{{joined with the next piece|다음 조각과 합칩니다}}</text>
+</svg>
